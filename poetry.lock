@@ -2283,4 +2283,4 @@ docs = ["six", "sphinx"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.16"
-content-hash = "74070be0565df298532c6ac37f35ba44d11f370f0b72e18c1c1e3c7a60cd46b4"
+content-hash = "a2bee08a4bade1c293018323861260390634c5f9aab90a353198f13a30f82d60"
