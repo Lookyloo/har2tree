@@ -15,63 +15,63 @@ files = [
 
 [[package]]
 name = "amazon-ion"
-version = "0.16.0"
+version = "0.16.1"
 description = "Amazon Ion"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "amazon_ion-0.16.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:aad1d3515a22c943b86503676717ef9c0622203fd5ff3d84082aa89caa249bef"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:74933c232d91e774c4aa08933960fd43e0c99b41f429a1125a450cee2d1a334d"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:a571562a7c7116a5bafe8c1b7ea8a8aa57d687eacd68894aab55e5c6476aa78a"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ab28c2750c0ddde84fc2064763b44d6a0ba177297f295b878c21782d51eb0752"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:622cd04e942c2831101c8239c502f4692cad6701e593cf0795118040aadbd8b0"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-musllinux_1_2_aarch64.whl", hash = "sha256:8507532e760161510c395e6d7e90ec22fb66427a0b70d01ad2ce3a09c6ccc068"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-musllinux_1_2_i686.whl", hash = "sha256:9be4c3af586c3596eba6e63d6616a29c55c9b0012efb67aecee8ea61a35471d7"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:8fa0c7551e756270fa6cb212780a44b60d1af10baff330f56f29d14708110b02"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-win_amd64.whl", hash = "sha256:c1839bcc709c7bff3e4f4f4c1f6d13f39e39430e3f33a29e50c712fdd1624f12"},
-    {file = "amazon_ion-0.16.0-cp310-cp310-win_arm64.whl", hash = "sha256:d8ebcc22c5a025847b6d063840561e64a01edcab7f62662361d964ce277eabdd"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:34e2c764cd94c89bf7c45d178499554e5cdb1f266b6a485724a66dbaec940377"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:c1ccc589668aa68e1b480bb8bf8cd6dbf0eabb0f581cf0d57add543e69e37eb7"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:feceedeb4d032816c527f9a45b37a55f1c01470bc0cb5fe41bfac24dfa65d950"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:76a5ae41b94781d435288a61e857e72c1aa9a5580f17d0e062e9b506f680ac80"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:12f0a83e46f07cd15a729d0f4045ca229510f0cd0d9140f408dde3d2a9c26e6a"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:6e70f980f422503e76f65b97a0c291dc1e24c558468e15b2bc0ed19247b13260"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:053d5b8c8356a2565b9dececa542d6596a0ebd45585bdae871f06985e6f11ba7"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f7a968fab96b96c1ba81abccd973478d656005e838ec24e80d78127c38d0535b"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-win_amd64.whl", hash = "sha256:3c3a85ba20f8e415e87c057cff60cb5cf5d02a545626b7d24c6e45284e11f219"},
-    {file = "amazon_ion-0.16.0-cp311-cp311-win_arm64.whl", hash = "sha256:55f77a89c8168c4d68c931bc6a163e913e67307fbcbb269d73c5d400bd3a2c80"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:1c5290a6df51ef0c2f0b20c332c33cbc82049c2f49b472eaa7cb691e89757bc7"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:b2be900e5fcd5ff6b5c754a343df360ac3f080d0f7e22bdf25e8aacd70d3a13b"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:6eb2e057f2ca82b647dfb3ec5a7490657b5da106792105fb014abf4fdfb86682"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:27ee1b0a1de3c15c39a1031dee08e93129c1df6e7a73381ff4f79c2190c039e2"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:21cbeec4caaf6fb45f0c6cc95084255859d1615cddabe1e71a00f5059027e27b"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:6e891c9dca36cadfff25c5bb8f6f2f0b09e07e76b147fef0a99d7ed283f9c2da"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-musllinux_1_2_i686.whl", hash = "sha256:9f8cc92c07eaea262af82f2926698c8ccbf10293ac0cb1a720619557c2fd0620"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:3dd629a72b3ed0d42c303570eb8959ad989bcedec1c3723120bd58532ad5793c"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-win_amd64.whl", hash = "sha256:10f357a3f09c4cb40fdb91474411b4afca7964d8afdf5e0f82fd0295fc20e29c"},
-    {file = "amazon_ion-0.16.0-cp312-cp312-win_arm64.whl", hash = "sha256:1f7f5cbc149d7bf1a2dfdca655435b7bb6591a04850c2a58284f84a63e0b4852"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:c6f33f82efdc2328e91e7b531cf27d0f108db0d6accf744fef5d3b6f9c67b75a"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:96cb3b5434e1911e2f49504175e54a18a8d950ec8962173e8a258c107ed321a5"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:5e5ef23b26d7772e890ca506dea2bb8ec6c82712dd2a38acc08b9f07c9692752"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d0d9f560d835e9b9e2e00ca54143bef691d453101485b0a48cb21ec6a2f7f13c"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9c2d7a0387a746d5f53f08622c04098e2ba0f958780a9fdb3071b894f3897096"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:de19bb1d0a58e9c50a8c0a50a5b804492be66a99601c39e1561ed9d4b400e750"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-musllinux_1_2_i686.whl", hash = "sha256:66d2cd39116f6baac45a7c2b0fee9fb837b6621683d757b9410721d848b41ca7"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:12ec6c005dc7d0a7c30aee48ad1f1424764f60c1b4ebd702f3d3d3e135746b32"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-win_amd64.whl", hash = "sha256:a711220d59bf386e3ce9ab21476954837403b637c519103751eee1be10453a21"},
-    {file = "amazon_ion-0.16.0-cp313-cp313-win_arm64.whl", hash = "sha256:ef4be6dbfb02147aa4cc0c48f43d70dd8524e8a5e5e3f8bd00d88e952153e7a1"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-macosx_10_13_x86_64.whl", hash = "sha256:570d4e639dde97f197311a8322e80fb75d6379215f56ee29cf9a7244be8fd888"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:32a967f8a64af372fee1e88e57edb864bcd2028bde51da4c69e9f64878fa5eea"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:c22b18b30b6c43d6b2362563c5e974ec9d6d1a36afb501c3bb44940694859404"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f90487409bdf7ab088f63900ffb53b569815c5aba471c0aaa25383f054a77e70"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ac7bc954e7805dbaa8892daed17cf7c6f69f05112be4883094987c42534427d6"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:d785267af2da21651e4671f6da84e305e6a7eb3d3576492234d79727466fa66c"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-musllinux_1_2_i686.whl", hash = "sha256:c837dad73a41ff7dc0cec28d5f2f6a606161dd827f4987c7e21b4a44b4c816d8"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:920697218a1657f7f9e7c0e355bf3e131fdc171b3e7d4c35851ce873054a2650"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-win_amd64.whl", hash = "sha256:d5ba130103048db1311b95eacb1619527512edd0dc509b4fa56d6fd96a6d9294"},
-    {file = "amazon_ion-0.16.0-cp314-cp314-win_arm64.whl", hash = "sha256:ac1796e67646b33bfbac96c6890dfdf3e8a79b0775646d9a829e6cc485db08e4"},
-    {file = "amazon_ion-0.16.0.tar.gz", hash = "sha256:0d96b99f0bcce0822571612c783d7d1049775c55bc0828bf6dfee30c119041ed"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:ae87c63e21e52e8667767b88aea85443f372a4817bdce93f450c325a19422f08"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:c25233560afca51d4f4512d20b2df33d6bd8b42a5afe2cb7691c457fd96aacbd"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:f6c283ec3516e61f30a1d278d978c01718c49885102ba3dddd351cb719471e5a"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9825be335d78dec0817ab75b971e38ceb2dd7f36b9cfc7306610bf0e422bc516"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:61910ccf9b3843c9f37934e7304a0a276898d4afa7432b8d0bc9c0b8d72170dc"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-musllinux_1_2_aarch64.whl", hash = "sha256:6793e503069dff6121143e1b224b0c0804418acd045e72b344b8e410b9be5f9e"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-musllinux_1_2_i686.whl", hash = "sha256:67e5ee28a605699aedfbd16b36290eeb75c50057c3d2bbbd5a00478229c99d24"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:d6f11f132933c591a69eef142d208fa56a9a50a484a89fc08e6a35a4e2425de7"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-win_amd64.whl", hash = "sha256:83e8480b6936968e5dc81bd866d04919fb1cfbcb18686559ddc45b0ffaa397df"},
+    {file = "amazon_ion-0.16.1-cp310-cp310-win_arm64.whl", hash = "sha256:7e2ac838fa96e9d3c6a4bc06bb4c9d8492b195c76112900b86ea43ce25f4fc7f"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:467b61123c1595f045f14b3111303654854f9a480fd837ce852b828683f5b5f7"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:02a5c31588e31e1f222f9976bcb343d33b5fc2092c3ca04180bec24e2d6bd87d"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:18c0888bcb337700fc059fb926f032b8acaf8fb77ded579035dd2b4793524ec2"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:63f48a4a95bfb0a809ec78c3690b3c17a38ac1ed0f1f144161d891486e07cd37"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f160a56fbc55dd6670aae3f9c271a42e12f28375ac2d885f17d9de517c4708d5"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:447327e5d0a465e999790258d71a6e84f0402fd5bc85d48eaf8c0d45d0f00948"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:5e88c472886ad4e545c53eaccd811f6d1ccee9c5c9fb77f7b9df2276a75ba7b7"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:18e7093a81d2f93112e56ccb84475eba7d34a95ce27b25b96b08811c728d857b"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-win_amd64.whl", hash = "sha256:556d324a436f1ecd354c01b8b14c23e11bc7e16a7d74f4843dc48e1040fd8b8d"},
+    {file = "amazon_ion-0.16.1-cp311-cp311-win_arm64.whl", hash = "sha256:48374f7df3ee00f9541264e40c50a8b36f0959a2cc22607a43eacd178f7f494b"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:e08b28336c2c0452fdc96e3b7ae4dcd06731b54668ec44a662637520657c8ead"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:a09390ac7284521d58e1c8a756feeb660ec1f784dea47e1449f13f2f6f4f3871"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:f7305a087705ec6626c7f87f4f1bf4f78a77588d6a36e90502772078a8090ed6"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e97f75c262548cf56bd96402a8b5fa6a45179defa75d41d49eb6adf8a20c8269"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:54b21224f161b51448689789d1e19e403403eba3aa6e5fc2e04b36fb170711e1"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:50104a3d9a32c1e2cdaeac3793d6c5989f7f870b1f5a439914f19d139ff89f0c"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-musllinux_1_2_i686.whl", hash = "sha256:c511fd1dd52451eb6d9c44a5a9b8d1da12cf03984b136766db1e1a020c89e79c"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:dbfd9700e3176686f52c127890310f85dbf5019857eece7be1351376fa8aeb1a"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-win_amd64.whl", hash = "sha256:7026b11c890cc7ea31eeec6ff58c76cbd97eeaf750be5dea7fe72dd7dd0a32b2"},
+    {file = "amazon_ion-0.16.1-cp312-cp312-win_arm64.whl", hash = "sha256:702dde3bde3140c03ebecf10e4e87331682706742bbfaaffe4498d328b11aad2"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:2676dce61ab0758d67f28dab64d2563d00c2f9d3cbda47a34fc269620b558294"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:01f777eab319a8b5dd1de3826fdd5e2cb88905f86a1aef36ccfcae2bb3482801"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:2babd718937f57ada5412e4d7a343f3364924714232ce7ec7684c136e1d99e65"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0fec8f5fbaccc021c731e0f23f0854249539cf2df9ee5577925889ba268f158f"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:526b64328bc51b1b4579b47806fbda9bc6e3516a8cde485b575680ea144c503a"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:3403af6044f870f95ab9a51335dda37f63e6f17af07c7b6b2d07a34163878e2d"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-musllinux_1_2_i686.whl", hash = "sha256:936b199d42aa430df12470b6a9435d099c15c62093f9e29ff24eb69f1fd5429a"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:b5ee44cded6de04ffdb8892d5334a440c5539388e9bc5981c83177a0e4e996fa"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-win_amd64.whl", hash = "sha256:957bdb957cc8767ad504554ee94b7390417c9706200ce18c9d640b8a72156db5"},
+    {file = "amazon_ion-0.16.1-cp313-cp313-win_arm64.whl", hash = "sha256:be5f7598bcf1d7afd1cf66002f5f3ab961b19a6ad1898c71fa5a30b278d260ac"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-macosx_10_13_x86_64.whl", hash = "sha256:61667a6fd6069e53d6630ea8af68233c5b34d0c9a1248e465826256c8a25aa7f"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:ac7198f532305c648685d7933ca1c29202c555c1550408cc3e4b485687791da0"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:20f5f5aa552053fcb17d13ec77294a5b09d0bf7af7cd02ba34c081aa30d4cc7b"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4b7d3cd517479d42087546fb088ff1fbfaa7ff330d64629e7ba7d9d9633b45dc"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a65919d3ce282a4fcd5c8a264337091af1de7ae10c94a041b2038086a07b05cf"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:4ce1a4984596229cfda9b1f2fba769122e1f6ffbc1d2828c080f2872bdfb58e3"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-musllinux_1_2_i686.whl", hash = "sha256:e73c44f2df35d18199014e3b435b86645d9dc1437bc4cc8de675f113eea74a0b"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:dfe69393dd248e230e15f8daf4245fa3fa1c841ddcda1d3ef58782aa5668ac43"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-win_amd64.whl", hash = "sha256:4c090a0beaefc8ca8a970a7594f1e619adafe27d0498c3114dff5819a7c52f81"},
+    {file = "amazon_ion-0.16.1-cp314-cp314-win_arm64.whl", hash = "sha256:df93f2f22aa48ff251e1c46a022f93a6685a4c20ff8852546d7443f33dd8c82c"},
+    {file = "amazon_ion-0.16.1.tar.gz", hash = "sha256:175735c8146993096b06ad716dccc3c45abb371d6498b0764a0580d39e02d769"},
 ]
 
 [package.dependencies]
@@ -621,14 +621,14 @@ webpoet = ["web-poet (>=0.24.1,<0.25)"]
 
 [[package]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"},
-    {file = "idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"},
+    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
+    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
 ]
 
 [package.extras]
@@ -1519,6 +1519,75 @@ files = [
 ]
 
 [[package]]
+name = "orjson"
+version = "3.13.0"
+description = "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+files = [
+    {file = "orjson-3.13.0-cp310-cp310-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:4f66eac85b072092e9941c3111882afd7527bf926cbc717038fa3654b582002b"},
+    {file = "orjson-3.13.0-cp310-cp310-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:efa160215c4630836d3b1250af4c7a305acd8239e0d75aff986b8088c2fcacb6"},
+    {file = "orjson-3.13.0-cp310-cp310-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:4e5c8175e1574dcbe446ee654275d353c1d78bbd9a0dc9f209bf35c9df72d171"},
+    {file = "orjson-3.13.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:78a12d4f8d740cc9ae197f5223682e5e960ba61b4fb2ce5a6a3bb54e83fde28e"},
+    {file = "orjson-3.13.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:93c70a5e22bbbbdeafc7b273441e8452a196041d67fd4d9a9c450c66370a8486"},
+    {file = "orjson-3.13.0-cp310-cp310-musllinux_1_2_aarch64.whl", hash = "sha256:7b3bc6b81835ce65f4729ae401607583d41139c6de95bc7453f450f1391d3e7b"},
+    {file = "orjson-3.13.0-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:6d0684895b119ad167fb4ec05113639dc7f728022deec4756a710e838ed92e7a"},
+    {file = "orjson-3.13.0-cp310-cp310-win_amd64.whl", hash = "sha256:7991921c5da527a963b6d4cffd0e4ea89c7e71d4be0c8be1bfe6edb223ce7d96"},
+    {file = "orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:948bad47f2e2e43527f14248364a0e5dee26dd3184691010ec4a1ebeb0fd6771"},
+    {file = "orjson-3.13.0-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:1807c2fa49d393c7ee95fd1ef1b39cbb24aa3ccd81f30b84503ba59407666960"},
+    {file = "orjson-3.13.0-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:637dbca1fccffe83780e806fbc0f17427c0c59bf822528eb0acc8f0aa9f19acb"},
+    {file = "orjson-3.13.0-cp311-cp311-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:554948becd1110123ef9f6a6e1310fd92b2d07d2cbac6dbf65df3de75702e736"},
+    {file = "orjson-3.13.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:dd9d9a101bd8dbfad112170f009cd155e52bb8c936468821a0d03cbb96c0e426"},
+    {file = "orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:89bcf2d4bc6c9a7e1763c8cf534f38712e66b76a0fefda7fb7785462f0d635e4"},
+    {file = "orjson-3.13.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:a79cdc4934fe81f593072c94e13da3095e9d41c2deef8f6ff2901794ca1c5042"},
+    {file = "orjson-3.13.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:50a5202ba388b3850ba24437951727d3aa6d79a21964a30ae8dc6a059a5fd34c"},
+    {file = "orjson-3.13.0-cp311-cp311-win_amd64.whl", hash = "sha256:a0377d6962fa431c93ecd78fdea771bb62ec545b24ee0c5d4e32acf2260af259"},
+    {file = "orjson-3.13.0-cp311-cp311-win_arm64.whl", hash = "sha256:1d84820b2ec4ac975cba482214032de5b0dbdd17046170c98e642ef9c4a4ee4b"},
+    {file = "orjson-3.13.0-cp312-cp312-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:fb8644dc6d705e1269ed2842bf4dbe2b4e50d670de503bf79d5cef3a5148a4c7"},
+    {file = "orjson-3.13.0-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:6ff2a2c67f35202f7d823753d38ad371a9b7fc297567cdfff4420e763cb9f6f8"},
+    {file = "orjson-3.13.0-cp312-cp312-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:65c4e0e106ccc7265b488385659117a6805c37d042f737558ecd68aa0c67ad8f"},
+    {file = "orjson-3.13.0-cp312-cp312-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:fbbad6b9b1da43f25c1f5b20cd5a268e028a2fc95d5a8d1ade6059973bc71584"},
+    {file = "orjson-3.13.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ae1d895cf7bbfd50ef34bb63bb727b14514f259f3e3f8dd010783bd38e864c6e"},
+    {file = "orjson-3.13.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:bceadfd314bd238f584fc229a4bbaf0e573597e7a026dec5429fbf29fd66c641"},
+    {file = "orjson-3.13.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:b74c30e56346aad067937d766846ee74c231d1d18aad3f324e9b9261de3b2d5e"},
+    {file = "orjson-3.13.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:4329c19b8a25693f60a77b867c9d2a3ab637b20e36f5b7bea7f5acb492b44b15"},
+    {file = "orjson-3.13.0-cp312-cp312-win_amd64.whl", hash = "sha256:b571236d8393edcd3236e07423f762bfcf571f852aad667a3bce9e7b755e0790"},
+    {file = "orjson-3.13.0-cp312-cp312-win_arm64.whl", hash = "sha256:8594956a75223f657e1e68c568c0eeb3dd145f02cd6b78a47fd9a8095dbc4eae"},
+    {file = "orjson-3.13.0-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:64e8f345048d988c8b68d3882e5d41028fca1219a9939b32e4a77be34c8ae8e3"},
+    {file = "orjson-3.13.0-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:ded33b972cffdaf4ca0ac917338ab61d2bb10d68987dbcae641c313fbfdbf499"},
+    {file = "orjson-3.13.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:45e34deb3437509f4ec9888dd9ee5dc426cfe21be10f1eb4ea3a9e4d33034f9e"},
+    {file = "orjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:9825b954155b345c4759f24e5f8d652b9aec2261bb5d4e1abe06bba0a1200535"},
+    {file = "orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:b081f0e7b600ff24513dec4ca75507fa05e904607847e386e8310d5b7b96b6c7"},
+    {file = "orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:cbed5f4c4b88d94bcc36115f4c3bb3aa25da1563a5c3328aa3acebce2b083040"},
+    {file = "orjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:e9b61676116f755126b90e740a9cff36b91562f47ec330056cc88cc3b9f02f4b"},
+    {file = "orjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:3ef75ed7e81dae34a3649f82df52cd85f9ac839a7d6ec78ab355b33b3b27ef7f"},
+    {file = "orjson-3.13.0-cp313-cp313-win_amd64.whl", hash = "sha256:4ee06e53b998c71ce3eb93b86222912fdd9dcced685ac64d4525d36fac338ea4"},
+    {file = "orjson-3.13.0-cp313-cp313-win_arm64.whl", hash = "sha256:89efecad02515df7f318d0613b5dfd6d2a1acd323a2b8294712789a715945525"},
+    {file = "orjson-3.13.0-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:a7bfc7db961c7d96cb75889dc6a1e4ae1e91d87ee61da564f582bd742b8dfeef"},
+    {file = "orjson-3.13.0-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:91d933e668ff0ffe164d7c2daec36beba6d1ce7fadb71538fbe142a71f8a1e6e"},
+    {file = "orjson-3.13.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:6c8bfe728b81b0fd58a3c7f3f9c5a113f87f2992c9948e0f28707aafd737c0bc"},
+    {file = "orjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:e8e05549f3b30f9d8a8e28c5aba11cc2a4b90b90961ec685ca58444b0815fc09"},
+    {file = "orjson-3.13.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c749ab3ac30b5ab1ffb7677f8b92eacfdfdc5260210baa398f845bc3714c05d8"},
+    {file = "orjson-3.13.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:58a9619d88f8818d9ab6b39d70d203789457ba13c1ed5d274f33ce9ae7e81a36"},
+    {file = "orjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:2715c4808d1571029ed18fd07a82140bf3ba7def0dc89f8d015c416e3649bf87"},
+    {file = "orjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:08bf722f923d2100bc5e5a5dcf72c656db557049c1bea26582fdd5dd9d5395a1"},
+    {file = "orjson-3.13.0-cp314-cp314-win_amd64.whl", hash = "sha256:6adcaa85d79977659a448b4123a88eb33511a11ed2db243535ad7ea88a6668e0"},
+    {file = "orjson-3.13.0-cp314-cp314-win_arm64.whl", hash = "sha256:83705c12b4afde10c62a5dd3fe6fdb21b7900bd0dcd5af1c85612ae94d0ee590"},
+    {file = "orjson-3.13.0-cp315-cp315-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:5ef4d4157392a0439b74f7e49e5636b4ea43d9616bd0884effc0195fffcaa2d5"},
+    {file = "orjson-3.13.0-cp315-cp315-macosx_15_0_arm64.whl", hash = "sha256:84d87e322e1674408f85adea63f11aa19201eba082755aec20ebc217f493bbd2"},
+    {file = "orjson-3.13.0-cp315-cp315-manylinux_2_39_aarch64.whl", hash = "sha256:8c2ac5c09b017c484df1b4c68b2cf250b4e8ba08204cb58e7cd6cbbc71a9c902"},
+    {file = "orjson-3.13.0-cp315-cp315-manylinux_2_39_armv7l.whl", hash = "sha256:51d11525bc3ca736fa97ce4e4c7da9999cc00bf261522bede43b4e7531bd7965"},
+    {file = "orjson-3.13.0-cp315-cp315-manylinux_2_39_i686.whl", hash = "sha256:ac81530647c3423107cf61c3481e91f57134e9ddfb6ef83f5150ccbdcbc3a3ee"},
+    {file = "orjson-3.13.0-cp315-cp315-manylinux_2_39_x86_64.whl", hash = "sha256:0526a3456db67b264c6d661b5f090077f326b6cd074d0ef53a72763595dec5d7"},
+    {file = "orjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:dd61e64802d51d1e4f16531c64536354fc3bc67932dc0cff254044f72bf0f187"},
+    {file = "orjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:c5e3ccaac3106e8fa6e2f2f6962449d7c757d7b067e41b395a19d6f0d6cec892"},
+    {file = "orjson-3.13.0-cp315-cp315-win_amd64.whl", hash = "sha256:7804dd1d6161da0e53b284c2aebf20f23e78eaac617300803e1467d1828d987f"},
+    {file = "orjson-3.13.0-cp315-cp315-win_arm64.whl", hash = "sha256:f5c05a8fee59309f537590a1ff12d3c1009c485e96a50a9ac60dd085c09d0fc0"},
+    {file = "orjson-3.13.0.tar.gz", hash = "sha256:d1de5eb04485110c5da4c657e49168995d55e076b1ce60f1a042e254f4186c4f"},
+]
+
+[[package]]
 name = "packaging"
 version = "26.4"
 description = "Core utilities for Python packages"
@@ -2283,4 +2352,4 @@ docs = ["six", "sphinx"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.16"
-content-hash = "74070be0565df298532c6ac37f35ba44d11f370f0b72e18c1c1e3c7a60cd46b4"
+content-hash = "0f1f3d575c4d5a8c715efba7fcdabac8f38d0b20734da6b39ef1fc4f906d6eb0"

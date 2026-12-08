@@ -30,6 +30,7 @@ dependencies = [
     "charset-normalizer (>=3.4.9,<4.0.0)",
     "amazon-ion (>=0.16)",
     "tinycss2-core-attributes (>=1.5.1.0,<2.0.0.0)",
+    "orjson (>=3.13.0,<4.0.0)",
 ]
 
 [project.urls]

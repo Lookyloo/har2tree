@@ -6,7 +6,6 @@ import binascii
 import copy
 import hashlib
 import ipaddress
-import json
 import logging
 import uuid
 import re
@@ -24,6 +23,7 @@ from urllib.parse import unquote_plus, urlparse, urljoin, parse_qs
 import blackboxprotobuf
 import dns.message
 import json_stream  # type: ignore[import-untyped]
+import orjson
 
 from amazon.ion import simpleion  # type: ignore[import-untyped]
 from bs4 import BeautifulSoup
@@ -62,7 +62,7 @@ class HarTreeNode(TreeNode):  # type: ignore[misc]
 
     def to_json(self) -> str:
         """Make d3js compatible json"""
-        return json.dumps(self.to_dict(), default=harnode_json_default)
+        return orjson.dumps(self.to_dict(), default=harnode_json_default).decode()
 
 
 class URLNode(HarTreeNode):
@@ -173,6 +173,16 @@ class URLNode(HarTreeNode):
 
         # NOTE: by the HAR specs: "Absolute URL of the request (fragments are not included)."
         self.add_feature('name', unquote_plus(har_entry['request']['url']))
+
+        # Store the raw har entry for rendering later,
+        # /!\ without the posted data and the content
+        #     because it is decoded and we dont need to duplicate it.
+        har_to_store = copy.deepcopy(har_entry)
+        if 'postData' in har_to_store['request']:
+            har_to_store['request']['postData'].pop('text', None)
+        if 'content' in har_to_store['response']:
+            har_to_store['response']['content'].pop('text', None)
+        self.add_feature('raw_har', har_to_store)
 
         # 2026-30-01: Keep original URL so it can be parsed by faup
         if (har_entry['request']['url'].startswith('blob:')
@@ -342,7 +352,7 @@ class URLNode(HarTreeNode):
                         # at this stage, it will always be bytes or str
                         try:
                             # NOTE 2023-08-22: loads here may give us a int, float or a bool.
-                            decoded_posted_data = json.loads(decoded_posted_data)
+                            decoded_posted_data = orjson.loads(decoded_posted_data)
                             self.add_feature('posted_data_info', "Successfully decoded POST request.")
                         except Exception:
                             self.add_feature('posted_data_info', "Unable to decode POST request.")
@@ -413,7 +423,7 @@ class URLNode(HarTreeNode):
                             if isinstance(decoded_posted_data, str):
                                 decoded_posted_data = decoded_posted_data.encode()
                             message, typedef = blackboxprotobuf.protobuf_to_json(decoded_posted_data)
-                            decoded_posted_data = [{'protobuf_message': json.loads(message), 'typedef': typedef}]
+                            decoded_posted_data = [{'protobuf_message': orjson.loads(message), 'typedef': typedef}]
                         except Exception as e:
                             self.logger.warning(f'Unable to decode POST of type {mimetype_lower}: {e}')
                             self.add_feature('posted_data_info', f"Unable to decode {mimetype_lower} POST properly.")
@@ -426,7 +436,7 @@ class URLNode(HarTreeNode):
                     if isinstance(decoded_posted_data, (str, bytes)):
                         try:
                             # Check if it is a json blob, and tear it as that, or do something else.
-                            decoded_posted_data = json.loads(decoded_posted_data)
+                            decoded_posted_data = orjson.loads(decoded_posted_data)
                             self.add_feature('posted_data_info', "Successfully decoded POST request.")
                             got_json = True
                         except Exception:
@@ -447,7 +457,7 @@ class URLNode(HarTreeNode):
                     try:
                         # NOTE 2023-08-22: Quite a few text entries are in fact json, give it a shot.
                         # loads here may give us a int, float or a bool.
-                        decoded_posted_data = json.loads(decoded_posted_data)
+                        decoded_posted_data = orjson.loads(decoded_posted_data)
                         self.add_feature('posted_data_info', "Decoded JSON out of POST request.")
                     except Exception:
                         # keep it as it is otherwise.
@@ -477,7 +487,7 @@ class URLNode(HarTreeNode):
             # NOTE 2023-08-22: Blind attempt to process the data as json
             if decoded_posted_data and isinstance(decoded_posted_data, (str, bytes)):
                 try:
-                    decoded_posted_data = json.loads(decoded_posted_data)
+                    decoded_posted_data = orjson.loads(decoded_posted_data)
                 except Exception:
                     pass
 
@@ -498,7 +508,7 @@ class URLNode(HarTreeNode):
                 self.add_feature('posted_data_size', 0)
             elif isinstance(decoded_posted_data, (list, dict)):
                 # set size to the json dump
-                self.add_feature('posted_data_size', len(json.dumps(decoded_posted_data)))
+                self.add_feature('posted_data_size', len(orjson.dumps(decoded_posted_data)))
             elif isinstance(decoded_posted_data, (str, bytes)):
                 # length
                 self.add_feature('posted_data_size', len(decoded_posted_data))

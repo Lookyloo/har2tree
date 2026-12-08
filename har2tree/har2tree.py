@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import gzip
 import hashlib
-import json
 import logging
 
 from collections import defaultdict
@@ -17,6 +16,8 @@ from typing import Any, TypedDict
 from collections.abc import Iterator
 from collections.abc import Callable
 from urllib.parse import unquote_plus, urlparse
+
+import orjson
 
 from .helper import rebuild_url, Har2TreeError, Har2TreeLogAdapter
 from .nodes import HostNode, URLNode
@@ -110,12 +111,12 @@ class HarFile():
             if self.path.suffix == '.gz':
                 self.is_compressed = True
                 with gzip.open(self.path, 'rb') as f:
-                    self.har = json.load(f)
+                    self.har = orjson.loads(f.read())
             else:
                 self.is_compressed = False
                 with self.path.open() as f:
-                    self.har = json.load(f)
-        except json.decoder.JSONDecodeError as e:
+                    self.har = orjson.loads(f.read())
+        except orjson.JSONDecodeError as e:
             raise Har2TreeError(f'HAR file is not a valid JSON file: {e}')
 
         root_name = self.path.stem
@@ -142,7 +143,7 @@ class HarFile():
         cookiefile = self.path.parent / f'{root_name}.cookies.json'
         if cookiefile.is_file():
             with cookiefile.open() as c:
-                self.cookies: list[dict[str, Any]] = json.load(c)
+                self.cookies: list[dict[str, Any]] = orjson.loads(c.read())
         else:
             self.logger.debug('No cookies file available.')
             self.cookies = []
@@ -150,7 +151,7 @@ class HarFile():
         framesfile = self.path.parent / f'{root_name}.frames.json'
         if framesfile.is_file():
             with framesfile.open() as c:
-                self.frames: FramesResponse = json.load(c)
+                self.frames: FramesResponse = orjson.loads(c.read())
         else:
             self.logger.debug('No frames file available.')
             self.frames = {}
@@ -346,7 +347,7 @@ class Har2Tree:
         # All the initial cookies sent with the initial request given to splash
         self.initial_cookies: dict[str, dict[str, Any]] = {}
         if hasattr(self._nodes_list[0], 'cookies_sent'):
-            self.initial_cookies = {key: cookie for key, cookie in self._nodes_list[0].cookies_sent.items()}
+            self.initial_cookies = {**self._nodes_list[0].cookies_sent}
 
         # Dictionary of all cookies received during the capture
         self.cookies_received: dict[str, list[tuple[str, URLNode, bool]]] = defaultdict(list)
@@ -387,7 +388,7 @@ class Har2Tree:
                             n.cookies_sent[c_sent].append({'setter': setter_node,
                                                            '3rd_party': is_3rd_party})
         if self.locally_created_not_sent:
-            self.logger.debug(f'Cookies locally created & never sent {json.dumps(self.locally_created_not_sent, indent=2)}')
+            self.logger.debug(f'Cookies locally created & never sent {orjson.dumps(self.locally_created_not_sent, option=orjson.OPT_INDENT_2).decode()}')
 
         # Add context if urls are found in external_ressources
         for n in self._nodes_list:
